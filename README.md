@@ -1,4 +1,5 @@
 # Battleship – Java Command-Line Game
+![Battleship Java Command-Line Game](assets/battleship-thumbnail.png)
 
 A Java command-line implementation of the classic Battleship
 strategy game, featuring two-player gameplay, configurable
